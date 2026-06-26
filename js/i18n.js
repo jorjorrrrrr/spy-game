@@ -108,6 +108,11 @@ SG.i18n = (function () {
       howto_s2_t: '2 · 輪流形容', howto_s2: '依發言順序，每人用「一句話」形容自己的詞，不能直接說出來。',
       howto_s3_t: '3 · 主持人投票', howto_s3: '討論後大家投票，主持人在手機上點選得票最高者淘汰，並揭曉其身份。',
       howto_s4_t: '4 · 勝負', howto_s4: '揪出所有臥底→平民勝；臥底活到與平民人數相等→臥底勝。',
+      howto_win_title: '勝負條件',
+      howto_win_civ: '所有臥底都被票出局，平民方立刻獲勝。',
+      howto_win_spy: '只要存活的臥底人數 ≥ 存活的非臥底（平民＋白板）人數，臥底方獲勝。例如場上剩 1 臥底＋1 平民時，臥底就贏了。',
+      howto_win_blank: '白板屬於平民陣營：沒有提示詞，目標是混過去並幫忙揪出臥底。',
+      howto_win_note: '每回合由主持人淘汰得票最高者；若臥底還沒被抓完，就進入下一回合繼續。',
       howto_tip: '小撇步：形容詞別太精準（會暴露），也別太模糊（會被當臥底）。',
 
       // toasts / misc
@@ -210,6 +215,11 @@ SG.i18n = (function () {
       howto_s2_t: '2 · Describe', howto_s2: 'In speaking order, each player describes their word in ONE sentence, without saying it.',
       howto_s3_t: '3 · Host vote', howto_s3: 'After discussion everyone votes. The host taps the most-voted player to eliminate and reveal their role.',
       howto_s4_t: '4 · Winning', howto_s4: 'Catch every spy → civilians win. Spies survive until they equal the civilians → spies win.',
+      howto_win_title: 'Winning & Losing',
+      howto_win_civ: 'Once every spy has been voted out, the civilians win immediately.',
+      howto_win_spy: 'As soon as the surviving spies are no fewer than the surviving non-spies (civilians + blanks), the spies win. Example: with 1 spy and 1 civilian left, the spies win.',
+      howto_win_blank: 'Blanks are on the civilians\' side: they get no word and try to blend in while helping catch the spies.',
+      howto_win_note: 'Each round the host eliminates the most-voted player; if any spy remains, another round begins.',
       howto_tip: 'Tip: don\'t describe too precisely (you\'ll expose yourself) or too vaguely (you\'ll look like the spy).',
 
       toast_saved: 'Saved', toast_deleted: 'Deleted', toast_imported: 'Imported',

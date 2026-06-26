@@ -688,13 +688,27 @@ SG.ui = (function () {
     const step = (icn, title, txt) =>
       '<div class="card card-row" style="align-items:flex-start"><span class="ci-ic" style="background:var(--accent-soft);color:var(--accent)">' + ic(icn, 22) + '</span>' +
       '<div><b>' + esc(title) + '</b><p class="note" style="margin-top:3px">' + esc(txt) + '</p></div></div>';
+    const winRow = (cls, label, txt) =>
+      '<div class="card-row" style="align-items:flex-start;gap:10px">' +
+      '<span class="role-tag ' + cls + '" style="margin-top:2px;flex:none">' + esc(label) + '</span>' +
+      '<p class="note" style="flex:1;margin:0">' + esc(txt) + '</p></div>';
+    const winCard =
+      '<div class="card"><div class="card-row" style="margin-bottom:14px">' +
+      '<span class="ci-ic" style="background:var(--accent-soft);color:var(--accent)">' + ic('trophy', 22) + '</span>' +
+      '<b style="font-size:1.05rem">' + esc(t('howto_win_title')) + '</b></div>' +
+      '<div class="stack-sm">' +
+      winRow('civ', t('role_civilian'), t('howto_win_civ')) +
+      winRow('spy', t('role_spy'), t('howto_win_spy')) +
+      winRow('blank', t('role_blank'), t('howto_win_blank')) +
+      '</div>' +
+      '<p class="note" style="margin-top:14px">' + esc(t('howto_win_note')) + '</p></div>';
     const body =
       '<div class="stack">' +
       '<div class="banner">' + ic('mask', 22) + '<div class="bt"><span>' + esc(t('howto_intro')) + '</span></div></div>' +
       step('eye', t('howto_s1_t'), t('howto_s1')) +
       step('users', t('howto_s2_t'), t('howto_s2')) +
       step('vote', t('howto_s3_t'), t('howto_s3')) +
-      step('trophy', t('howto_s4_t'), t('howto_s4')) +
+      winCard +
       '<div class="banner" style="background:var(--accent-soft)">' + ic('dice', 22) + '<div class="bt"><span>' + esc(t('howto_tip')) + '</span></div></div>' +
       '</div>' +
       '<div class="actions"><button class="btn btn-primary btn-lg btn-block" data-go="setup">' + ic('play', 22) + esc(t('home_play')) + '</button></div>';
