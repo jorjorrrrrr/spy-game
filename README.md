@@ -59,9 +59,9 @@ git remote add origin https://github.com/<you>/<repo>.git
 git push -u origin main
 ```
 
-到 GitHub 倉庫的 **Settings → Pages**，將 *Source* 設為 `Deploy from a branch` → `main` / `/ (root)`。
-本專案所有路徑皆為相對路徑，於 `https://<you>.github.io/<repo>/` 子路徑下可正常運作。
-（也已附 `.github/workflows/pages.yml`，推上去即自動部署。）
+到 GitHub 倉庫的 **Settings → Pages**，將 *Source* 設為 `Deploy from a branch` → `main` / `/ (root)` → Save。
+本專案為純靜態網站、所有路徑皆相對，於 `https://<you>.github.io/<repo>/` 子路徑下可正常運作；
+之後每次 `git push` 都會自動重新部署。
 
 ## 📥 匯入題庫格式 · Word-bank Import Format
 
