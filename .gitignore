@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# logs / deps (this project has no build step or dependencies)
+node_modules/
+npm-debug.log*
+*.log
+
+# misc
+.cache/
